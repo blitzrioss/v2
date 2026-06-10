@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #061218;
+  color: #e7f7f1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::selection {
+  background: rgba(45, 212, 191, 0.28);
+  color: #f8fafc;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.presentation-mesh {
+  background:
+    radial-gradient(circle at 16% 18%, rgba(52, 211, 153, 0.18), transparent 26%),
+    radial-gradient(circle at 84% 16%, rgba(251, 191, 36, 0.14), transparent 24%),
+    radial-gradient(circle at 54% 78%, rgba(45, 212, 191, 0.12), transparent 28%),
+    linear-gradient(180deg, #051015 0%, #0b1d25 42%, #061218 100%);
+}
+
+.islamic-digital-pattern {
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(251, 191, 36, 0.08) 1.2px, transparent 1.3px),
+    linear-gradient(rgba(45, 212, 191, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(45, 212, 191, 0.05) 1px, transparent 1px);
+  background-size: 34px 34px, 34px 34px, 34px 34px;
+  mask-image: radial-gradient(circle at center, black 52%, transparent 100%);
+}
+
+.slide-noise {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(circle at center, black 45%, transparent 100%);
+}
+
+.ppt-stage {
+  box-shadow:
+    0 30px 90px rgba(3, 12, 17, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 0 0 1px rgba(45, 212, 191, 0.07);
+}
+
+.progress-glow {
+  box-shadow: 0 0 30px rgba(45, 212, 191, 0.3);
+}
+
+.float-soft {
+  animation: float-soft 6s ease-in-out infinite;
+}
+
+.illustration-aura {
+  position: relative;
+}
+
+.illustration-aura::before {
+  content: "";
+  position: absolute;
+  inset: -8%;
+  border-radius: 2rem;
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.2), transparent 60%);
+  filter: blur(22px);
+  z-index: -1;
+}
+
+.arch-card {
+  border-radius: 2rem 2rem 1.6rem 1.6rem;
+  clip-path: path("M 24 460 L 24 132 C 24 72 78 24 144 24 L 376 24 C 442 24 496 72 496 132 L 496 460 Z");
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .float-soft,
+  .progress-glow {
+    animation: none !important;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+  }
+}
